@@ -41,6 +41,6 @@
     "@babel/preset-env": "^7.9.6",
     "@babel/preset-react": "^7.9.4",
     "react-router-dom": "^5.2.0",
-    "web3": "^1.2.7"
+    "web3": "^4.16.0"
   }
 }
